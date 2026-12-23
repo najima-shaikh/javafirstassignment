@@ -1,3 +1,5 @@
-2026/12/09-20:13:20.314 26a0 Reusing MANIFEST C:\Users\Naiem\OneDrive\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
-2026/12/09-20:13:20.314 26a0 Recovering log #3
-2026/12/09-20:13:20.314 26a0 Reusing old log C:\Users\Naiem\OneDrive\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log 
+2026/12/23-18:22:04.050 26dc Recovering log #13
+2026/12/23-18:22:04.050 26dc Level-0 table #15: started
+2026/12/23-18:22:04.050 26dc Level-0 table #15: 0 bytes OK
+2026/12/23-18:22:04.066 26dc Delete type=0 #13
+2026/12/23-18:22:04.067 26dc Delete type=3 #11
